@@ -1,0 +1,10 @@
+package cn.hollis.nft.turbo.order.sharding.strategy;
+
+/**
+ */
+public enum ShardingStrategyEnum {
+    /**
+     * 默认
+     */
+    DEFAULT;
+}
